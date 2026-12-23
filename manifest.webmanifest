@@ -1,0 +1,5 @@
+{
+  "name": "AIT สแกนตึก", "short_name": "AIT สแกน", "description": "ถ่ายรูปรอบอาคาร AIT พร้อมแผนที่นำทาง รูปเก็บไว้ในเครื่อง",
+  "start_url": "./", "scope": "./", "display": "standalone", "orientation": "portrait", "background_color": "#f3f1ed", "theme_color": "#a3342c", "lang": "th",
+  "icons": [{ "src": "icon-192.png", "sizes": "192x192", "type": "image/png" }, { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }]
+}
